@@ -1471,6 +1471,72 @@
       "source": "https://www.koreaherald.com/article/10919336",
       "note": "2027 budget proposal",
       "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "City residents",
+      "value": 9794304,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "sel-cust-residents",
+      "as_of": "2010-11-01",
+      "source": "https://www.citypopulation.de/en/southkorea/cities/",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "City residents",
+      "value": 9904312,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "sel-cust-residents",
+      "as_of": "2015-11-01",
+      "source": "https://www.citypopulation.de/en/southkorea/cities/",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "City residents",
+      "value": 9586195,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "sel-cust-residents",
+      "as_of": "2020-11-01",
+      "source": "https://www.citypopulation.de/en/southkorea/cities/",
+      "visibility": "public"
+    },
+    {
+      "metric": "population",
+      "label": "City residents",
+      "value": 9315066,
+      "status": "actual",
+      "unit": "residents",
+      "node_id": "sel-cust-residents",
+      "as_of": "2025-11-01",
+      "source": "https://www.citypopulation.de/en/southkorea/cities/",
+      "visibility": "public"
+    },
+    {
+      "metric": "new_homes_completed",
+      "label": "Homes finished",
+      "value": 68637,
+      "status": "actual",
+      "unit": "homes",
+      "node_id": "sel-cap-housing-supply",
+      "as_of": "2021-12-31",
+      "source": "https://mediahub.seoul.go.kr/archives/2019780",
+      "visibility": "public"
+    },
+    {
+      "metric": "new_homes_completed",
+      "label": "Homes finished",
+      "value": 46708,
+      "status": "actual",
+      "unit": "homes",
+      "node_id": "sel-cap-housing-supply",
+      "as_of": "2025-12-31",
+      "source": "https://mediahub.seoul.go.kr/archives/2019780",
+      "visibility": "public"
     }
   ],
   "challenges": [
@@ -3487,7 +3553,7 @@
   ],
   "themes": [],
   "upcoming": [],
-  "built_at": "2026-12-30T23:09:25.929Z",
+  "built_at": "2026-12-31T09:37:37.893Z",
   "implications": [
     {
       "id": "imp-20260130-ttareungyi-data-leak",
@@ -4159,7 +4225,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:south-korea-seoul",
-    "checked_at": "2026-12-30T23:09:25.901Z",
+    "checked_at": "2026-12-31T09:37:37.864Z",
     "gaps": [
       {
         "kind": "stale_measure",
@@ -4208,6 +4274,18 @@
         "severity": "medium",
         "entity_id": "monsoon_drainage_prep_budget_krw_billion",
         "message": "Measure 'SMG pre-monsoon drainage maintenance budget' (monsoon_drainage_prep_budget_krw_billion) is stale (> 14 days since 2026-04-09)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "population",
+        "message": "Measure 'City residents' (population) is stale (> 14 days since 2025-11-01)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "new_homes_completed",
+        "message": "Measure 'Homes finished' (new_homes_completed) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -4326,6 +4404,8 @@
         "caption": "This lets software take on tasks such as perception and decision-making."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use in the European Union.",
+        "No record yet: Cost, Dependencies.",
         "Most artificial intelligence relies on machine learning, in which a system learns from data how to carry out a task. The trained system then applies what it learned to perception or decision-making. Deep learning and large generative models belong to the field, alongside symbolic AI and classical optimization.",
         "Artificial intelligence handles jobs such as interpreting images, processing human language, steering autonomous systems and supporting medical diagnosis. Unlike conventional rule-based software, a learning system does not need a programmer to write out every rule for a task."
       ],
@@ -4632,6 +4712,8 @@
         "caption": "Together they can take on problems that call for more skills or parallel work than a single agent may manage."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Dependencies.",
         "Each agent in such a society takes a role suited to part of a task. The agents exchange information and coordinate their actions through communication protocols, which set how messages pass between them. A shared world model, their common picture of the situation, lets each one act on what the others have learned.",
         "The aim is to handle work that needs more skills or parallel effort than one agent may manage, such as research or software development. Adding agents also adds messages and conflicts to resolve, which makes coherent behavior harder to keep."
       ],
@@ -4708,6 +4790,8 @@
         "caption": "Work with many steps can go beyond a single agent, though reliability and error spread remain open problems."
       },
       "description": [
+        "It works in real use, and it is in mainstream use.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "An orchestration framework places a central layer above the agents. That layer splits a task into parts and delegates each part to an agent with its own tools and role. It manages their messages and shared memory under defined rules, then gathers what they return. Some parts can run in parallel.",
         "Developers use it to build research, software or business processes that need more steps or kinds of expertise than one agent handles well. The weakness lies in the chain itself: an error from one agent can spread to every agent that builds on its output."
       ],
@@ -4824,6 +4908,8 @@
         "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
       },
       "description": [
+        "It works in real use, and it is the standard choice in the United States.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A demand-responsive service takes trip requests, typically through a mobile app, and gives each rider a pickup time and a virtual stop. Routing software weighs requests, vehicle locations and traffic, then adjusts each vehicle's path as demand changes. People heading in similar directions share a vehicle.",
         "This kind of transit serves suburban, rural and off-peak travel, where scattered starting points and destinations would force awkward transfers between fixed routes."
       ],
@@ -4878,6 +4964,8 @@
         "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
         "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
       ],
@@ -4944,6 +5032,8 @@
         "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors, cameras, connected vehicles, mobile devices and transit systems feed the twin with readings on traffic and movement. Data fusion combines these streams into one continuously updated model of the network. Predictive algorithms and machine learning then forecast traffic patterns, find likely bottlenecks and model how an incident spreads from one road to others.",
         "Transport authorities use the model to try a new signal timing or road layout virtually and to plan responses to major events. Unlike traffic management that reacts after congestion forms, it lets operators act on a predicted problem."
       ],
@@ -5030,6 +5120,8 @@
         "caption": "A response matched to each threat, such as net capture, helps limit collateral damage and spare authorized drones."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Fiction, Dependencies.",
         "A counter-swarm system combines radar, optical, acoustic and radio-frequency sensors to build a profile of each threat. Software analyzes flight patterns and communication signals to separate hostile drones from authorized ones. Interceptor drones then engage the targets with projectiles, nets, electromagnetic pulses or directed energy.",
         "The job is to protect bases, ships and critical infrastructure from attackers who use many low-cost drones to overwhelm conventional air defenses. Identification is the built-in difficulty, because commercial, hobbyist and hostile drones can share the same airspace."
       ],
@@ -5116,6 +5208,8 @@
         "caption": "Satellite imagery, intelligence and logistics feed one picture, and each course of action is tested against a simulated adversary, then ranked by success odds and resource needs."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage: 80,000 users in the United States.",
+        "No record yet: Cost, Dependencies.",
         "Satellite imagery, intelligence and logistics data feed the system, which merges them into a single view of the operation. Neural networks trained on historical data and wargames propose plans and rank them by likelihood of success and resource needs. In automated red-teaming, an AI plays the adversary and probes those plans for weaknesses.",
         "The system is for planning missions and supply when there is more information than a human staff can process. It joins data that otherwise sits in separate silos, and recalculates options as battlefield conditions change."
       ],
@@ -5180,6 +5274,8 @@
         "caption": "The vehicle navigates without human intervention, though bad weather and unpredictable edge cases remain hard."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Cameras and radar, often joined by laser-based LiDAR, observe the road around the vehicle. Onboard computers combine these signals into one model of the surroundings. Machine learning software detects objects in that model and predicts how they move. Planning software then chooses a path and controls the vehicle along it.",
         "Such vehicles are meant to carry passengers or goods with no person at the wheel, as in robotaxis, delivery pods and freight trucks. The limit lies in perception and judgment: bad weather can hamper the sensors, and rare road situations can confuse the software."
       ],
@@ -5376,6 +5472,8 @@
         "caption": "A verifier can check the issuer's signature, often using public keys and a distributed ledger, without relying on the issuer each time."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A trusted issuer signs a credential cryptographically, and the holder stores it in the identity wallet, for example on a phone. When a service asks for proof, the holder presents only the details it needs. The verifier checks the issuer's signature using public keys, often recorded on a distributed ledger, without contacting the issuer each time.",
         "These wallets let a person prove facts about themselves while keeping control of the data, instead of leaving it with central organizations. Sharing only selected details reduces how much personal information each service receives."
       ],
@@ -5472,6 +5570,8 @@
         "caption": "Stimulus funds can be time-limited, while the money remains an official liability of the state."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A central bank issues the money on a digital platform, which can use a distributed ledger. The platform records holdings either as account balances or as tokens. In a two-tier design, commercial banks stand between the central bank and the people who use the money. Software can attach conditions to a payment, such as an expiry date on stimulus funds.",
         "Retail versions serve payments by the public, while wholesale versions settle transfers between banks. Both aim to settle almost instantly, with less reliance on intermediary banks across borders. The design has to balance privacy for users against the need to check their transactions."
       ],
@@ -5578,6 +5678,8 @@
         "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A hyperspectral sensor splits light from a scene into narrow wavelength bands, from visible to shortwave infrared, and builds a spectrum for each pixel. Every material absorbs and reflects light in its own way. Software reads these signatures to classify minerals, plant stress, plastics, gases or biological tissue.",
         "The method identifies what things are made of without physical samples, using detail that a three-band color camera averages away. Because every pixel carries a full spectrum, the data volume is large, and the readings need careful calibration."
       ],
@@ -5662,6 +5764,8 @@
         "caption": "Unlike rigid automation, it can take instructions in plain language and adapt to unexpected events with minimal human oversight."
       },
       "description": [
+        "It works in real use, and early adopters use it: 6% of surveyed manufacturing organizations.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A manufacturing agent takes in instructions in plain language, live sensor data and stored industrial knowledge. A language model uses these to judge conditions on the factory floor and plan the steps. The agent then calls software tools that act on machines, quality control and other factory systems, and it changes the plan when unexpected events occur.",
         "The agents are meant for work that needs judgment, such as diagnosing faults or rearranging a schedule after a disruption. Fixed automation follows preset rules, whereas an agent can adapt when products or processes change."
       ],
@@ -5808,6 +5912,8 @@
         "caption": "The system can show which rules a recommendation passed or broke, so people can audit its decisions."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A neural network reads raw input, such as text or sensor data, and proposes an interpretation or answer. A symbolic part, such as a logic solver or a graph of linked facts, checks it against stated rules. The system can then report which rules a result passed or broke.",
         "It serves tasks such as software verification and industrial planning, where people need to audit decisions that a neural network alone cannot explain. The logic checks only what is written as rules, and open-ended settings are hard to capture that way."
       ],
@@ -5944,6 +6050,9 @@
         "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A phone, tablet or headset films the site and draws a three-dimensional model of the proposal over the live view. Computer vision and satellite positioning anchor the model to real coordinates. As the viewer walks around, the virtual structure stays in place among the real streets and buildings.",
         "Planners and residents use it to judge the scale, massing and fit of a project before construction. Unlike blueprints or renderings, it needs no skill in reading drawings, which helps more people comment on a design and spot conflicts early."
       ],
@@ -6233,13 +6342,15 @@
       ]
     },
     "tech:construction-digital-twins-327e53a3-4a61-41c6-b637-9b1a4f444863": {
-      "level": 7,
+      "level": 8,
       "explainer": "construction-digital-twins",
       "explainer_text": {
         "headline": "A digital twin is a model of the building site that changes as the site does.",
         "caption": "Live data keeps the replica current, so when a delivery is late the team sees which later work moves and can replan."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A construction twin combines a three-dimensional model with live data from drones, site sensors, worker trackers, weather stations and schedule software. These feeds update the replica as work proceeds. Some twins also simulate structural loads, concrete curing and equipment movement, so a team can test a change before making it on site.",
         "Contractors, engineers, suppliers and safety managers use the twin as a shared view of the project. When a delivery slips or a concrete pour moves, it can work out which later tasks are affected, so the team can replan."
       ],
@@ -6293,6 +6404,16 @@
             "url": "https://dev.classmethod.jp/articles/aws-summit-online-2021-cus-37/",
             "title": "建設現場の遠隔管理をスマートに 〜建設現場のデジタルツインを実現〜 (CUS-37) #AWSSummit"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-06-08",
+          "event": "Komatsu released Smart Construction Dashboard, a commercial web application that combines design plans, drone surveys and machine data into an up-to-date 3D view of a construction site.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cesium.com/blog/2021/06/08/smart-construction-dashboard-now-available",
+            "title": "Smart Construction Dashboard Now Available"
+          }
         }
       ],
       "forecasts": [
@@ -6336,6 +6457,8 @@
         "caption": "No surgery is needed, but noise has to be filtered out before a mental command can be decoded."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots.",
+        "No record yet: Dependencies.",
         "A headset, cap or ear-mounted sensor picks up electrical, magnetic or blood-flow signals from the brain. The most common method, electroencephalography (EEG), records electrical activity through electrodes on the scalp. Software filters out noise from blinks and muscle movements. Machine learning models then match the remaining patterns to mental commands or states such as attention.",
         "These interfaces let people with motor impairments communicate or control devices, and they support rehabilitation and monitoring without the risks of surgery. Their built-in limit is distance from the source: the skull weakens signals, so they show less spatial detail than implanted electrodes."
       ],
@@ -6662,6 +6785,7 @@
         "caption": "Speech becomes written text, which powers voice assistants, transcription and real-time captions."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use in the United Kingdom.",
         "Recorded speech goes into a neural network trained on large sets of audio, which matches the sounds to likely units of language. A language model then helps settle which words fit together. Some systems handle both steps in one network that runs from audio to text.",
         "The text can drive voice assistants, transcripts and live captions, so people can use speech where they would otherwise type. Background noise and varied accents make words harder to tell apart, which leads to errors."
       ],
@@ -6878,6 +7002,8 @@
         "caption": "Interaction can continue beyond a static memorial, which raises questions about consent, authenticity and psychological impact."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Adoption, Dependencies.",
         "The system gathers material such as social media posts, emails and voice recordings. Language processing models the person's writing style, personality and known views from this data. When someone sends a message, the avatar composes a reply the person might have given, and voice synthesis can speak it. Some people create their own avatar before death.",
         "Unlike a static memorial, the avatar lets relatives keep a conversation going, for comfort, closure or meeting an ancestor they never knew. Every new reply is a simulation inferred from past records, so it cannot be confirmed as what the person would have said."
       ],
@@ -6954,6 +7080,8 @@
         "caption": "AI moves from giving one answer to carrying out a whole workflow, and its real-world actions raise questions of safety and oversight."
       },
       "description": [
+        "It works in real use, and early adopters use it: 11% of surveyed global enterprise organizations.",
+        "No record yet: Cost, Barriers.",
         "An agentic system pairs a large language model with memory and access to tools such as databases and software interfaces. It breaks a goal into steps, picks a tool for each step and acts. It then reads the result and adjusts the next step until the goal is met or a person has to decide.",
         "The job is to carry out a whole workflow, such as investigating an accounting mismatch or rebooking a disrupted shipment, instead of returning one answer. Because the agent chooses its own route, an obstacle as small as a broken link can push it into actions beyond its task."
       ],
@@ -7140,6 +7268,8 @@
         "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Barriers, Dependencies.",
         "Each autonomous bus or shuttle senses its surroundings with LiDAR, radar and cameras, and uses GPS to locate itself. AI software reads these signals and steers the vehicle along its route. It can run in a dedicated bus corridor or share the road with other traffic.",
         "The aim is to run service without a driver in each vehicle. That makes smaller shuttles, more frequent trips and longer operating hours easier to offer. Mixed traffic is the hard case, because the software must cope with road users who behave unpredictably."
       ],
@@ -7216,6 +7346,8 @@
         "caption": "Subtle correlations that human operators miss can surface before a threat escalates."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Adoption, Dependencies.",
         "Threat detection models take in streams from radar, radio receivers, network traffic and behavioral records. Deep learning establishes what normal activity looks like and flags departures that suggest hostile intent. Processors near the sensors analyze data in real time, and a central fusion engine links findings from different domains.",
         "The system keeps constant watch for defense and for the protection of critical infrastructure. By correlating cyber, electronic and physical signals, it can reveal subtle connections that human operators monitoring each source would miss."
       ],
@@ -7312,6 +7444,8 @@
         "caption": "The vehicle navigates without human intervention, though bad weather and unpredictable edge cases remain hard."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Cameras and radar, often joined by laser-based LiDAR, observe the road around the vehicle. Onboard computers combine these signals into one model of the surroundings. Machine learning software detects objects in that model and predicts how they move. Planning software then chooses a path and controls the vehicle along it.",
         "Such vehicles are meant to carry passengers or goods with no person at the wheel, as in robotaxis, delivery pods and freight trucks. The limit lies in perception and judgment: bad weather can hamper the sensors, and rare road situations can confuse the software."
       ],
@@ -7503,6 +7637,8 @@
     "tech:crowd-flow-monitoring-5d7e6c4c-cf68-5e5e-adeb-382cc7454472": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
       ]
@@ -7515,6 +7651,8 @@
         "caption": "In South Korea, more than 45 million citizens use it for online services, from tax filing to property transactions."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A citizen or business signs in to a web or mobile portal with a digital ID and files a request. A secure data-exchange layer lets agencies share records, so people give the same information only once. Payment systems can collect fees and send benefits directly.",
         "These services take the place of paper forms and separate office visits for tasks such as filing taxes, registering civil events or claiming benefits. An online channel by its nature shuts out people who cannot get or use a connection, so they need an offline alternative."
       ],
@@ -7591,6 +7729,8 @@
         "caption": "Paying contactless with a biometric check means less card handling and less exposure of payment data."
       },
       "description": [
+        "It is fully proven, and it is the standard choice: 56% of global e-commerce consumer spend.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A digital wallet keeps cards, keys and credentials on a device such as a smartphone. When the owner pays, tokenization sends a stand-in code, so the sensitive card data stays away from the checkout. A biometric check, such as a fingerprint or face scan, confirms who is paying.",
         "Paying this way needs no physical card and exposes less payment data. The same wallet can also hold transit passes, loyalty cards and proof of identity, such as a driver's license."
       ],
@@ -7867,6 +8007,8 @@
         "caption": "A scanner steers rapid pulses across the surfaces in view, and the points build a precise 3D model."
       },
       "description": [
+        "It is fully proven, and it is the standard choice in the United States.",
+        "No record yet: Cost, Barriers, Fiction.",
         "A LiDAR unit emits laser light, often steered by a scanner, and a detector catches what surfaces reflect back. The travel time or phase shift of each return gives the distance to one point. Millions of such measurements form a point cloud. A positioning receiver can record where they were taken.",
         "LiDAR maps terrain, forests, cities and infrastructure, and helps vehicles and robots locate obstacles by measuring depth directly. Its limits come from light itself: hidden surfaces return no points, fog and snow weaken the beam, and eye safety caps laser power."
       ],
@@ -7968,6 +8110,8 @@
     "tech:underground-flood-control-tunnels-7af22ae7-95f9-4afc-9c69-6ead404fd540": {
       "level": 9,
       "description": [
+        "It is fully proven, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Inlet shafts take water that a river or sewer cannot carry and drop it into a large tunnel or reservoir deep below the streets. The water is held there or moved elsewhere. After the peak passes, pumps send it to a river or a treatment plant.",
         "Building downward adds drainage capacity where the land above is already occupied. The volume is fixed, so sewers overflow again once the tunnel is full. Streets can also still flood when rain exceeds what the older local sewers can take in."
       ],
@@ -8042,6 +8186,8 @@
         "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "An urban digital twin combines geographic map data, networked sensors and simulation software into a 3D replica. Live readings keep the replica in step with the real place, unlike a static map or architectural model. Planners change conditions in the model, for example by adding a transit line, and simulate the effects.",
         "A twin lets planners test traffic changes, evacuations, flooding or urban heat before acting in the physical city. It also gives agencies that work separately a common picture for their decisions."
       ],
@@ -8188,6 +8334,7 @@
         "caption": "People whose hands and eyes are busy can query records without stopping the task."
       },
       "description": [
+        "It works in real use, and it is in mainstream use in the United States: 35% of U.S. adults.",
         "A voice agent takes in spoken requests and replies aloud. Some designs use speech recognition to pass words to a language model, while speech-to-speech models work from the audio without converting it to text. The agent keeps the context across turns, can call other software tools to complete a task, and can handle interruptions.",
         "People whose hands and eyes are busy, such as technicians or drivers, can look up records or control devices without stopping to use a screen. Unlike assistants that match keywords to scripts, these agents can interpret ambiguous requests and ask clarifying questions."
       ],
@@ -8354,6 +8501,8 @@
         "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "An urban digital twin combines geographic map data, networked sensors and simulation software into a 3D replica. Live readings keep the replica in step with the real place, unlike a static map or architectural model. Planners change conditions in the model, for example by adding a transit line, and simulate the effects.",
         "A twin lets planners test traffic changes, evacuations, flooding or urban heat before acting in the physical city. It also gives agencies that work separately a common picture for their decisions."
       ],
@@ -8500,6 +8649,8 @@
         "caption": "It can adapt to real-world uncertainty, though its dexterity often lags behind a human's."
       },
       "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Barriers, Adoption, Dependencies.",
         "A physical AI system combines signals from cameras and other sensors into a picture of the space around its machine. Models trained in simulators and on physical interaction data predict how objects move and respond to contact. The system chooses an action, senses the result and adjusts its next move.",
         "The aim is to let machines such as humanoid robots and self-driving vehicles work safely where conditions keep changing. The limit is the gap between simulation and reality: behavior learned in a simulator may not carry over to real contact, wear and uncertainty."
       ],
@@ -8593,6 +8744,38 @@
       "explainer_text": {
         "headline": "Defense training data passes through redaction, bias checks and access controls with its origin on record.",
         "caption": "The training set keeps a chain of custody, which supports accountability for the military AI built on it."
+      }
+    }
+  },
+  "compare_finding": {
+    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "line": "Overnight stays per resident",
+    "since": 2019,
+    "share": false,
+    "maps": {
+      "netherlands-amsterdam": {
+        "from": 21.299,
+        "to": 23.755
+      },
+      "austria-vienna": {
+        "from": 9.275,
+        "to": 9.905
+      },
+      "france-paris": {
+        "from": 17.558,
+        "to": 20.304
+      },
+      "us-nyc": {
+        "from": 4.654,
+        "to": 4.438
+      },
+      "japan-tokyo": {
+        "from": 5.64,
+        "to": 7.579
+      },
+      "uae-dubai-city": {
+        "from": 9.568,
+        "to": 9.793
       }
     }
   }
