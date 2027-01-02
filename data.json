@@ -5120,8 +5120,8 @@
         "caption": "A response matched to each threat, such as net capture, helps limit collateral damage and spare authorized drones."
       },
       "description": [
-        "It works in real use, but commercial use is at an early stage.",
-        "No record yet: Fiction, Dependencies.",
+        "It works in real use.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "A counter-swarm system combines radar, optical, acoustic and radio-frequency sensors to build a profile of each threat. Software analyzes flight patterns and communication signals to separate hostile drones from authorized ones. Interceptor drones then engage the targets with projectiles, nets, electromagnetic pulses or directed energy.",
         "The job is to protect bases, ships and critical infrastructure from attackers who use many low-cost drones to overwhelm conventional air defenses. Identification is the built-in difficulty, because commercial, hobbyist and hostile drones can share the same airspace."
       ],
@@ -5215,33 +5215,13 @@
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1999",
-          "event": "Paul Cohen (Univ. of Massachusetts) surveyed DARPA/AFRL work (HPKB, CoABS, Capture the Flag) on giving computers a deep understanding of courses of action, so they could serve as command-and-control assistants.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.aiai.ed.ac.uk/project/ksco/ksco-1999/HTML/41-cohen/tsld001.htm",
-            "title": "Deep Understanding of Courses of Action"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2007-07",
-          "event": "DARPA issued the Deep Green solicitation for a battle command decision support system (Commander's Associate, Blitzkrieg, Crystal Ball) that projects the effects of plans and rates outcomes by utility and flexibility.",
+          "level": 3,
+          "reached_on": "1998",
+          "event": "Researchers described FOX-GA, a tool that uses a genetic algorithm to generate and evaluate battlefield courses of action for military planners, and reported very promising initial evaluations with domain experts.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.nextgov.com/people/2007/07/darpa-wants-better-decision-making-on-battlefield/231458",
-            "title": "DARPA wants better decision-making on battlefield"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2010-09-29",
-          "event": "Moffat and Fellows published an exploratory research implementation that used game theory and genetic algorithms to emulate higher-level military command planning in a closed-form conflict simulation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://search.emarefa.net/en/detail/BIM-491678-using-genetic-algorithms-to-represent-higher-level-planning-",
-            "title": "Using Genetic Algorithms to Represent Higher-Level Planning in Simulation Models of Conflict"
+            "url": "https://aaai.org/?p=85878",
+            "title": "FOX-GA: A Planning Support Tool for Assisting Military Planners in a Dynamic and Uncertain Environment"
           }
         },
         {
@@ -7316,12 +7296,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2016-05",
-          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
-          "confidence": "medium",
+          "reached_on": "2014-01-06",
+          "event": "Induct launched Navia, an electric driverless shuttle, in the United States and announced it as commercially available.",
+          "confidence": "high",
           "source": {
-            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
-            "title": "First Autonomous Electric Vehicle Hits The Road"
+            "url": "https://prnewswire.com/news-releases/induct-launches-navia-the-first-100-percent-electric-self-driving-shuttle-in-the-us-238980311.html",
+            "title": "Induct launches Navia, the first 100 percent electric self-driving shuttle in the US"
           }
         }
       ],
@@ -7393,33 +7373,13 @@
           }
         },
         {
-          "level": 6,
-          "reached_on": "2015",
-          "event": "The Dstl-funded SAPIENT system of autonomous sensors and a fusion module was demonstrated in realistic base protection scenarios with live sensors and targets, assessing threats without human control.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.gov.uk/government/news/plug-and-play-autonomous-sensors",
-            "title": "Plug and play autonomous sensors"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-03",
-          "event": "Anduril ran Lattice AI sensor towers in a pilot with DHS and a local Border Patrol office; the AI detected people and sent real-time alerts to CBP agents. The Texas test ran from March 2018, with a San Diego pilot in early 2018.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://techcrunch.com/2018/06/11/anduril-lattice-sentry-palmer-luckey",
-            "title": "Palmer Luckey's defense company Anduril is already leading to arrests at the southern border"
-          }
-        },
-        {
           "level": 8,
-          "reached_on": "2020-09",
-          "event": "US Customs and Border Protection paid Anduril $36 million for AI-powered autonomous surveillance towers that detect people crossing the border and alert agents.",
+          "reached_on": "2009",
+          "event": "BRS Labs of Houston, maker of AISight software that watches camera feeds, learns behaviour patterns and flags unusual activity, had a contract base of $10 million in 2009, the company later reported.",
           "confidence": "medium",
           "source": {
-            "url": "https://techcrunch.com/2020/09/10/anduril-cbp-ghost-2020/",
-            "title": "Anduril wins CBP contract for autonomous surveillance towers"
+            "url": "https://www.securityinfowatch.com/video-surveillance/press-release/10484775/giant-gray-formerly-brs-labs-brs-labs-sees-exponential-growth-in-2010-first-quarter-of-2011",
+            "title": "BRS Labs sees 'exponential growth' in 2010, first quarter of 2011"
           }
         }
       ],
@@ -7641,6 +7601,38 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1987-10-02",
+          "event": "Mitsubishi Electric filed a Japanese patent application, later granted as US 4,924,416, for detecting how crowded an elevator hall is from television camera images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4924416A/en",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-11-15",
+          "event": "London Luton Airport chose Xovis, after competitive bidding, to supply 3D sensors and software that track passengers anonymously at its checkpoints.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aviationpros.com/airport-business/security-safety-compliance/press-release/12381348/xovis-ag-london-luton-airport-chooses-xovis",
+            "title": "London Luton Airport Chooses Xovis"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-01-30",
+          "event": "A market report announcement listed many vendors of crowd analytics, including NEC, Nokia, Sightcorp, AGT International, CrowdVision and iOmniscient.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://prnewswire.com/news-releases/global-crowd-analytics-market-2018-2019--forecast-2024---key-players-are-nec-nokia--sightcorp-300786615.html",
+            "title": "Global Crowd Analytics Market 2018-2019 & Forecast to 2024"
+          }
+        }
       ]
     },
     "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f": {
@@ -8214,12 +8206,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -8340,23 +8332,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1987",
-          "event": "Apple's Knowledge Navigator concept video showed a tablet whose user converses by voice with an animated 'butler' software agent. The voice assistant was a concept only and was not built.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Knowledge_Navigator",
-            "title": "Knowledge Navigator"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2022-11-17",
-          "event": "The whisper.cpp 'Talk' demo showed spoken conversation with a language model in a browser: speech recognition (Whisper), a GPT-2 reply, and speech output.",
-          "confidence": "low",
+          "reached_on": "1980-01",
+          "event": "Stephen Levinson and Kathleen Shipley of Bell Labs reported a laboratory system that took airline reservation and timetable requests as a spoken dialogue over an ordinary telephone line and answered by voice.",
+          "confidence": "high",
           "source": {
-            "url": "https://github.com/ggerganov/whisper.cpp/discussions/167",
-            "title": "Talk = GPT-2 + Whisper + WASM #167"
+            "url": "https://archive.org/stream/bstj59-1-119/bstj59-1-119_djvu.txt",
+            "title": "A Conversational-Mode Airline Information and Reservation System Using Speech Input and Output"
           }
         },
         {
@@ -8529,12 +8511,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -8748,7 +8730,7 @@
     }
   },
   "compare_finding": {
-    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "text": "New York has 4.6% fewer overnight stays per resident than in 2019, Tokyo 34% more.",
     "line": "Overnight stays per resident",
     "since": 2019,
     "share": false,
